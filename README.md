@@ -13,9 +13,9 @@
 </p>
 
 <div align="center">
-🚀 Software Engineer with a strong focus on AI, code quality, and developer tools
+🚀 Software Engineer at <a href="https://canonical.com/">Canonical</a> — Ubuntu Runtimes & Rust toolchain
 <br/>
-🔭 Currently exploring LLM-powered applications and automation
+🔭 Focused on systems packaging, developer tools, and AI-assisted workflows
 <br/>
 🌐 Check out my website at <a href="https://www.ruancomelli.com">ruancomelli.com</a>
 </div>
@@ -45,6 +45,28 @@ I'm a software developer who loves to code, but there's more to me than just ~~c
 ---
 
 ### 💼 Work Experience
+
+#### [Canonical](https://canonical.com/) – _Software Engineer_ (2026 – Present)
+
+On the Ubuntu Runtimes team, I focus on the Rust toolchain and Ubuntu distribution engineering:
+
+- 🦀 Package, upgrade, and backport the Rust toolchain (`rustc`, `cargo`, `clippy`, `rustfmt`, `rustdoc`, `rust-src`, `rust-miri`) across current and LTS Ubuntu releases (22.04, 24.04, 26.04)
+- 🔧 Debug and resolve multi-architecture build failures (FTBFS) and `autopkgtest` regressions across `x86_64`, `armhf`, `riscv64`, and WASI
+- 📦 Contribute to the Ubuntu archive by unblocking package migrations, fixing bugs across Python, C/C++, and Go packages, and upstreaming patches to Debian and open-source projects
+- 🐳 Create and maintain [Chisel](https://github.com/canonical/chisel-releases) slice definitions for the Rust toolchain to enable minimal Ubuntu container images
+- 🤖 Extend internal backporting automation, integrate AI/LLM workflows for code review and diff analysis, author official Ubuntu documentation, and evaluate technical interviews
+
+#### [Intellectsoft](https://www.intellectsoft.net/) – _Senior Software Engineer, contractor_ (2025 – 2026)
+
+- 🔌 Designed and implemented a new API for quick comparison of different GenAI models
+- 🛠️ Investigated and resolved critical backend issues across multiple applications, unblocking production deployments for 5 apps
+- 📚 Developed RAG capabilities for a QnA agent, including an ETL pipeline, vector DB integration, and retrieval logic
+
+#### [Waivern](https://www.waivern.com/) – _Senior Software Engineer, freelance_ (2025 – 2026)
+
+- 🛡️ Led initial development of an [open-source framework](https://github.com/waivern-compliance/waivern-compliance) for GDPR and EU AI Act compliance analysis
+- 🧩 Designed a modular plugin architecture to support diverse legal and technical use cases
+- 🧭 Advised as a technical consultant on system design and long-term engineering direction
 
 #### [Sourcery](https://sourcery.ai/) – _Senior Software Engineer_ (2021 – 2025)
 
@@ -81,6 +103,9 @@ At Sourcery, I contributed to building intelligent tools for developers:
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![LangChain](https://img.shields.io/badge/-LangChain-3178C6?style=flat&logo=chainlink&logoColor=white)
 ![LLMs](https://img.shields.io/badge/-LLMs-FF6F00?style=flat&logo=openai&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
@@ -94,6 +119,8 @@ At Sourcery, I contributed to building intelligent tools for developers:
 
 #### 💪 Strong Skills
 
+- Rust toolchain maintenance & Ubuntu/Debian packaging (`dpkg`, `debuild`, `dh-cargo`, `lintian`, `autopkgtest`, Launchpad)
+- Minimal Ubuntu container images with [Chisel](https://github.com/canonical/chisel-releases) slice definitions
 - Python development (libraries, packages, testing)
 - LLM integration and prompt engineering (Pydantic AI, LangChain, LangSmith, LangGraph)
 - Code quality tooling and static analysis (Ruff, MyPy, Tree-Sitter)
@@ -106,10 +133,10 @@ At Sourcery, I contributed to building intelligent tools for developers:
 
 #### 🌱 Current Focus
 
-- 🦀 Learning the Rust programming language
-- 🌐 Practicing full-stack development
-- 🐙 Contributing to open-source projects
-- 🔧 Building more efficient developer tools
+- 🦀 Maintaining the Rust toolchain and Chisel slices across Ubuntu releases
+- 📚 Deepening skills in Go, Rust, Docker, and Kubernetes
+- 🐙 Contributing to Ubuntu, Debian, and open-source projects
+- 🤖 Building better developer tools and AI-assisted engineering workflows
 
 ---
 
@@ -151,6 +178,8 @@ At Sourcery, I contributed to building intelligent tools for developers:
 
 - [Rust](https://github.com/rust-lang/rust):
   - [Add `const` support for float rounding methods #141521](https://github.com/rust-lang/rust/pull/141521): Added `const` support for rounding methods (`floor`, `ceil`, `trunc`, `round`, `round_ties_even`) across all float types (`f16`, `f32`, `f64`, `f128`) - _my first contribution to the Rust project!_
+- [Chisel Releases](https://github.com/canonical/chisel-releases):
+  - Created and maintain Chisel slice definitions for the Rust toolchain to enable minimal Ubuntu container images
 
 #### 📋 Useful Gists
 
@@ -244,10 +273,11 @@ I occasionally share my knowledge and experiences through talks:
 
 Here's what my development environment looks like:
 
-- **Editor/IDE**: [Cursor](https://cursor.sh/) as my main IDE, with [Helix](https://helix-editor.com/) for quick edits
+- **Editor/IDE**: [Zed](https://zed.dev/) as my main editor, with [Helix](https://helix-editor.com/) for quick edits
+- **AI Agents**: [OpenCode](https://opencode.ai/) + [OpenRouter](https://openrouter.ai/)
 - **Terminal**: [Alacritty](https://alacritty.org/) with [Zellij](https://zellij.dev/) as multiplexer
 - **Shell**: [NuShell](https://www.nushell.sh/) as primary, with Bash as fallback
-- **OS**: Ubuntu 24.04.2 LTS
+- **OS**: Ubuntu 26.04 LTS
 - **Theme**: [Dracula](https://draculatheme.com/) (created by [a fellow Brazilian](https://zenorocha.com/) 🇧🇷)
 
 #### ⚡ Productivity Toolkit
@@ -437,9 +467,8 @@ I'm always open to interesting conversations and collaboration opportunities. Fe
 
 #### 🤝 I'm currently interested in:
 
-- 💼 Work opportunities in software development, AI, and developer tools
-- 🌟 Contributing to open-source projects, especially in Python and Rust
-- 🧩 Collaborating on innovative developer tools and LLM applications
-- 🔄 Exchanging ideas about code quality, automation, and developer experience
+- 🌟 Contributing to open-source projects, especially in Rust, Python, and the Ubuntu/Debian ecosystem
+- 🧩 Collaborating on innovative developer tools and AI-assisted workflows
+- 🔄 Exchanging ideas about systems engineering, code quality, automation, and developer experience
 
 If any of these align with your interests or needs, don't hesitate to reach out!
