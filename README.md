@@ -14,10 +14,10 @@
 
 ### 🙋‍♂️ About Me
 
-I'm a software developer who loves to code, but there's more to me than just ~~crafting bugs~~ programming:
+Outside of ~~crafting bugs~~ writing code:
 
 - 📍 Brazilian based in [Florianópolis](https://en.wikipedia.org/wiki/Florian%C3%B3polis)
-- 🎓 Mechanical Engineer by training - Bachelor's and Master's from the [Federal University of Santa Catarina (UFSC)](https://en.ufsc.br/)
+- 🎓 Mechanical engineer by training - Bachelor's and Master's from the [Federal University of Santa Catarina (UFSC)](https://en.ufsc.br/)
 - 💻 Software developer by passion (mostly self-taught)
 - 🦖 Dinosaur enthusiast (what's your favorite one?)
 - 🐕 Proud father to two adorable chihuahuas who think they're much bigger than they actually are
@@ -114,26 +114,26 @@ On the Ubuntu Runtimes team, I focus on the Rust toolchain and Ubuntu distributi
 
 - 🛡️ Led initial development of an [open-source framework](https://github.com/waivern-compliance/waivern-compliance) for GDPR and EU AI Act compliance analysis
 - 🧩 Designed a modular plugin architecture to support diverse legal and technical use cases
-- 🧭 Advised as a technical consultant on system design and long-term engineering direction
+- 🧭 Advised on system architecture and long-term technical direction
 
 #### [Sourcery](https://sourcery.ai/) - _Senior Software Engineer_ (2021 - 2025)
 
-At Sourcery, I contributed to building intelligent tools for developers:
+Built AI code review and static analysis tools for developers:
 
 - 🤖 Designed and implemented LLM-powered systems for automated code review and bug fixing
 - 🔄 Re-architected and maintained an event-driven GitHub/GitLab bot infrastructure supporting natural language comment commands
 - 📝 Implemented automated PR titles and summaries, Mermaid diagram visualization, and security-focused reviews
 - 📊 Built evaluation datasets and scripts for AI-generated patches, using LangSmith for testing and observability
-- 🛠️ Improved our CLI, GitHub Actions, and IDE extensions to streamline workflows and increase adoption
+- 🛠️ Improved our CLI, GitHub Actions, and IDE extensions
 - ⚡ Led codebase modernization by replacing Black and PyLint with Ruff, making linting and formatting near-instantaneous
 - 🔍 Enhanced our static analysis engine and added linting and refactoring rules
 
 <details>
-<summary><b>Earlier Experience &amp; Research (2019 – 2023)</b></summary>
+<summary><b>Earlier Experience &amp; Research (2019 - 2023)</b></summary>
 
 #### [Elint](https://www.elint.io/) - _Tech Lead_ (2021)
 
-- 📄 Led a team in developing a proof-of-concept for automated PDF data extraction, successfully delivering a solution that was adopted by the client
+- 📄 Led a team that built an automated PDF extraction PoC, later adopted by the client
 - 🔎 Architected and implemented a custom OCR solution that outperformed state-of-the-art commercial tools, including Google Vision, by combining Tesseract with modern open-source models
 - ☁️ Designed and implemented serverless document processing pipelines using infrastructure-as-code
 
@@ -198,8 +198,6 @@ At Sourcery, I contributed to building intelligent tools for developers:
 
 ### 🎤 Talks & Presentations
 
-I occasionally share my knowledge and experiences through talks:
-
 <table>
 <tr>
 <th>Event</th>
@@ -215,7 +213,7 @@ I occasionally share my knowledge and experiences through talks:
 <td>
 <a href="https://www.youtube.com/watch?v=tRblTqqqJ04">🎥 Recording</a>
 </td>
-<td><em>In this talk, I shared how to build a code assistant using LLMs, with a focus on practical examples and tools.</em></td>
+<td><em>Practical patterns and tools for building an LLM-powered code assistant.</em></td>
 </tr>
 <tr>
 <td><a href="https://2022.pythonbrasil.org.br/">PyBR2022</a></td>
@@ -224,7 +222,7 @@ I occasionally share my knowledge and experiences through talks:
 <td>
 <a href="https://www.youtube.com/watch?v=DNsWPcGgi3c">🎥 Recording</a>
 </td>
-<td><em>In this talk, I shared some tips and tools for refactoring code, with a focus on automating code refactoring.</em></td>
+<td><em>Refactoring best practices and how to automate them.</em></td>
 </tr>
 </table>
 
@@ -233,8 +231,6 @@ I occasionally share my knowledge and experiences through talks:
 ---
 
 ### 💻 My Dev Setup
-
-Here's what my development environment looks like:
 
 - **Editor/IDE**: [Zed](https://zed.dev/) as my main editor, with [Neovim](https://neovim.io/) for quick edits
 - **AI Agents**: [OpenCode](https://opencode.ai/) + [OpenRouter](https://openrouter.ai/)
@@ -331,4 +327,4 @@ media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
 <img src="https://img.shields.io/badge/-Lattes-1A4E8A?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NDgiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNDQ4IDUxMiI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik05Ny44NzIgNDM0LjczM2MtNDYuMzM4LTk0Ljk0OS03My45MDYtMTUyLjI5LTczLjkwNi0xNTMuNzEzIDAtMi4zMjIgMi44MzEtMiAzMC42NzIgMy40NiA0OC45NjUgOS42MTQgNzUuMTI2IDEyLjMyNiAxMTguNzM1IDEyLjM0MiA1Ny42OTcuMDE2IDEwNC42OC05LjEyMiAxNDEuMTg1LTI3LjQ4NCAxOS4zMTEtOS43MTUgMzAuOTI1LTE4LjMyNyA0MC40MzctMjkuOTkzIDExLjcxNi0xNC4zNzggMTUuNDgtMjQuMjggMTUuNjE1LTQwLjk0Ny4xMTgtMTUuODUyLTIuMDE4LTI0LjIxMS0xMS4xOS00My42MDgtMy42My03LjY2NS02LjgxNy0xNi40NjMtNy4xMjItMTkuNTUtLjQ3NS00Ljk2OC0uMDY4LTUuNjggMy41OTUtNi4xMDQgOC4wMDMtLjk0OCA0Ny41MDcgMzcuNDAzIDYyLjA1NSA2MC4yNDEgMjUuMDc2IDM5LjM4NiAyNy4xMTEgODEuOTkzIDUuODg0IDEyMy4xOTUtMTMuMDQgMjUuMzE0LTI3LjQ1IDQyLjgyOC01MS41NzcgNjIuNzM0LTQwLjA5OSAzMy4wNjItODYuNzA4IDU2LjA4Ni0xNTEuMDY5IDc0LjYzNS0zNC41NyA5Ljk3LTkwLjQ3MSAyMi4wNTktMTAxLjk4NCAyMi4wNTktMi40NCAwLTcuMDItOC4wMDMtMjEuMjk2LTM3LjI4M2wtLjAzNC4wMTV6bTEyLjkwNC0xNTMuMTIxYy00NS4wMTYtNS44MzItODIuNzktMTAuOTAzLTgzLjk2LTExLjI3NS0yLS42NDQtOS4xNTUtMjQuNTE2LTEzLjE5MS00My45NDctMS4wMTctNC45MTctMi41MS0xNy45MzktMy4zMjMtMjguOTU4LTMuNjMtNDkuMTcgNy4wNjktODMuMTY2IDM1Ljc0LTExMy43MzVDOTQuNTgzIDMxLjk4NSAxOTguNTE2IDI1LjY5NCAzMTUuNzc3IDY3LjM3YzIwLjU4MiA3LjMyNSAyOC43NTUgMTIuNDExIDI0Ljk3NSAxNS41ODEtMi43OTcgMi4zNC0yMS43NTMgMi4zMDYtNTQuNTEtLjEwMi01MS4yMDQtMy43NjQtOTAuMTgzIDMuMzU3LTExMC4yNzQgMjAuMTc2LTMwLjU4OCAyNS42MDItMjUuOTI0IDgxLjcyNCAxMy41MyAxNjIuNjgyIDQuMjczIDguNzY2IDguNTggMTcuMzQ1IDkuNTYzIDE5LjA5IDIuMjkgNC4wMTkuNjI4IDcuNzUtMy4zNTcgNy41NjMtMS42OTctLjA4MS0zOS45MTUtNC45MTItODQuOTI5LTEwLjc0NnptMTUxLjAxNi00NC4wNDdjLTM1LjkyOC02LjQ2LTY4LjIyNy0yOC43NC03OC42NTQtNTQuMjIyLTUuMDAyLTEyLjI0MS00Ljc2NS0yOC4yMTMuNTc2LTM3Ljc3NCA0LjgzMi04LjY0OCAxNy4zMS0xOC42NSAyOC40ODQtMjIuODM5IDE4LjYtNi45NjggNTEuMTctNC4xODggNzQuOTA3IDYuNDEgMjIuNTMzIDEwLjA1NSA0Mi41MDcgMjcuNzM4IDQ5LjkzMiA0NC4xODQgOS41MyAyMS4xMDkgMS41OTMgNDQuNjYtMTguODIgNTUuOTAxLTEzLjUzMSA3LjQ0My0zOS44MjcgMTEuMzI2LTU2LjQ0MyA4LjM0MXoiLz48L3N2Zz4=" alt="Lattes" />
 </a>
 
-I'm always open to interesting conversations and open-source collaborations — especially around Rust, Python, Ubuntu/Debian, developer tools, and AI-assisted workflows. Feel free to reach out or just say hi!
+I'm always open to interesting conversations and open-source collaborations - especially around Rust, Python, Ubuntu/Debian, developer tools, and AI-assisted workflows. Feel free to reach out or just say hi!
