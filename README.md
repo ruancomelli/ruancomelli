@@ -27,6 +27,22 @@ Outside of ~~crafting bugs~~ writing code:
 
 <br clear="right"/>
 
+#### 🎵 Let's listen to some music together!
+
+<a href="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?redirect=true">
+<picture>
+<source
+srcset="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?theme=dark"
+media="(prefers-color-scheme: dark)"
+/>
+<source
+srcset="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?theme=light"
+media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+/>
+<img src="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?theme=light" alt="Spotify Now Playing" />
+</picture>
+</a>
+
 ---
 
 ### 🚀 Featured Projects
