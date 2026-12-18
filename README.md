@@ -14,17 +14,18 @@
 <img src="assets/images/profile-hero.jpg" alt="Me and my dogs" width="40%" align="right">
 </div>
 
-### 🧑💻 About Me
+### 🙋‍♂️ About Me
 
 I'm a software developer who loves to code, but there's more to me than just ~~crafting bugs~~ programming:
 
-- 🇧🇷 Brazilian living in the beautiful [Florianópolis](https://en.wikipedia.org/wiki/Florian%C3%B3polis)
+- 📍 Brazilian based in [Florianópolis](https://en.wikipedia.org/wiki/Florian%C3%B3polis)
 - 🎓 Mechanical Engineer by formation - Bachelor's and Master's from the [Federal University of Santa Catarina (UFSC)](https://en.ufsc.br/)
 - 💻 Software developer by passion (self-taught almost everything I know)
 - 🦖 Dinosaur enthusiast (what's your favorite one?)
 - 🐕 Proud father to two adorable chihuahuas who think they're much bigger than they actually are
 - 🏐 Beach volleyball player with more enthusiasm than skill
-- 🎮 Last fell in love with [Hollow Knight](https://www.hollowknight.com/)
+- 🎮 Still in love with [Hollow Knight](https://www.hollowknight.com/) and [Silksong](https://hollowknightsilksong.com/)
+- 🎧 Addicted to [Pneuma, by TOOL](https://open.spotify.com/track/03sEzk1VyrUZSgyhoQR0LZ?si=c1d6546b226e4402)
 
 ---
 
@@ -104,7 +105,6 @@ At Sourcery, I contributed to building intelligent tools for developers:
 #### 💪 Strong Skills
 
 - Rust toolchain maintenance & Ubuntu/Debian packaging (`dpkg`, `debuild`, `dh-cargo`, `lintian`, `autopkgtest`, Launchpad)
-- Minimal Ubuntu container images with [Chisel](https://github.com/canonical/chisel-releases) slice definitions
 - Python development (libraries, packages, testing)
 - LLM integration and prompt engineering (Pydantic AI, LangChain, LangSmith, LangGraph)
 - Code quality tooling and static analysis (Ruff, MyPy, Tree-Sitter)
@@ -114,6 +114,12 @@ At Sourcery, I contributed to building intelligent tools for developers:
 - Type-safe Python development
 - Scientific software development and reproducibility
 - LLM system evaluation and testing
+
+#### 🐍 Python Stack
+
+- **Libraries & Frameworks**: [Pydantic](https://docs.pydantic.dev/), [LangChain](https://www.langchain.com/), [Typer](https://typer.tiangolo.com/), [Rich](https://rich.readthedocs.io/), [SQLAlchemy](https://www.sqlalchemy.org/), [MkDocs](https://www.mkdocs.org/)
+- **Data & ML**: [NumPy](https://numpy.org/), [Pandas](https://pandas.pydata.org/), [Pandera](https://pandera.readthedocs.io/), [TensorFlow](https://www.tensorflow.org/), [Keras](https://keras.io/), [AutoKeras](https://autokeras.com/)
+- **Tooling & Quality**: [uv](https://docs.astral.sh/uv/), [Pytest](https://docs.pytest.org/), [Ruff](https://docs.astral.sh/ruff/), [Mypy](https://mypy.readthedocs.io/)
 
 #### 🌱 Current Focus
 
@@ -131,6 +137,14 @@ At Sourcery, I contributed to building intelligent tools for developers:
 <div align="center">
 <div style="display: flex,  flex-wrap: wrap,  justify-content: center,  gap: 20px, ">
 <div style="text-align: center,  max-width: 400px, ">
+<a href="https://github.com/ruancomelli/gitree">
+<img src="https://github-stats-extended.vercel.app/api/pin?username=ruancomelli&repo=gitree&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515" alt="Gitree" />
+</a>
+<p><em>A native git worktree workflow tool</em></p>
+</div>
+
+<div style="display: flex,  flex-wrap: wrap,  justify-content: center,  gap: 20px, ">
+<div style="text-align: center,  max-width: 400px, ">
 <a href="https://github.com/ruancomelli/brag-ai">
 <img src="https://github-stats-extended.vercel.app/api/pin?username=ruancomelli&repo=brag-ai&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515" alt="Brag AI" />
 </a>
@@ -144,71 +158,6 @@ At Sourcery, I contributed to building intelligent tools for developers:
 <p><em>Deep learning models for estimating heat flux in pool boiling experiments (Master's research)</em></p>
 </div>
 </div>
-</div>
-
-<!-- TODO: add ropeskip once it's public -->
-<!--
-<div align="center">
-<div style="text-align: center,  max-width: 400px, ">
-<a href="https://github.com/ruancomelli/ropeskip">
-<img src="https://github-stats-extended.vercel.app/api/pin?username=ruancomelli&repo=ropeskip&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515" alt="Ropeskip" />
-</a>
-<p><em>Description of the Ropeskip project</em></p>
-</div>
-</div>
--->
-
-#### 🎯 Notable Contributions
-
-- [Rust](https://github.com/rust-lang/rust):
-- [Add `const` support for float rounding methods #141521](https://github.com/rust-lang/rust/pull/141521): Added `const` support for rounding methods (`floor`, `ceil`, `trunc`, `round`, `round_ties_even`) across all float types (`f16`, `f32`, `f64`, `f128`) - _my first contribution to the Rust project!_
-- [Chisel Releases](https://github.com/canonical/chisel-releases):
-- Created and maintain Chisel slice definitions for the Rust toolchain to enable minimal Ubuntu container images
-
-#### 📋 Useful Gists
-
-<div align="center" style="display: flex,  flex-wrap: wrap,  justify-content: center,  gap: 10px, ">
-<a href="https://gist.github.com/ruancomelli/7ea42545621a260a99b981ab4c28696e">
-<picture>
-<source
-srcset="https://github-stats-extended.vercel.app/api/gist?id=7ea42545621a260a99b981ab4c28696e&theme=github_dark"
-media="(prefers-color-scheme: dark)"
-/>
-<source
-srcset="https://github-stats-extended.vercel.app/api/gist?id=7ea42545621a260a99b981ab4c28696e&theme=default"
-media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-/>
-<img src="https://github-stats-extended.vercel.app/api/gist?id=7ea42545621a260a99b981ab4c28696e&theme=default" alt="A maintenance script to fix, clean and upgrade packages (NuShell version)" />
-</picture>
-</a>
-
-<a href="https://gist.github.com/ruancomelli/62655014cd6d1154abb0bf3a77265ce8">
-<picture>
-<source
-srcset="https://github-stats-extended.vercel.app/api/gist?id=62655014cd6d1154abb0bf3a77265ce8&theme=github_dark"
-media="(prefers-color-scheme: dark)"
-/>
-<source
-srcset="https://github-stats-extended.vercel.app/api/gist?id=62655014cd6d1154abb0bf3a77265ce8&theme=default"
-media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-/>
-<img src="https://github-stats-extended.vercel.app/api/gist?id=62655014cd6d1154abb0bf3a77265ce8&theme=default" alt="A maintenance script to fix, clean and upgrade packages (Bash version)" />
-</picture>
-</a>
-
-<a href="https://gist.github.com/ruancomelli/b33fc3ce5afd75989216c3eab0f7e1ee">
-<picture>
-<source
-srcset="https://github-stats-extended.vercel.app/api/gist?id=b33fc3ce5afd75989216c3eab0f7e1ee&theme=github_dark"
-media="(prefers-color-scheme: dark)"
-/>
-<source
-srcset="https://github-stats-extended.vercel.app/api/gist?id=b33fc3ce5afd75989216c3eab0f7e1ee&theme=default"
-media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-/>
-<img src="https://github-stats-extended.vercel.app/api/gist?id=b33fc3ce5afd75989216c3eab0f7e1ee&theme=default" alt="Download commit history from a GitHub repository for a specific user" />
-</picture>
-</a>
 </div>
 
 ---
@@ -253,92 +202,22 @@ I occasionally share my knowledge and experiences through talks:
 
 Here's what my development environment looks like:
 
-- **Editor/IDE**: [Zed](https://zed.dev/) as my main editor, with [Helix](https://helix-editor.com/) for quick edits
+- **Editor/IDE**: [Zed](https://zed.dev/) as my main editor, with [Neovim](https://neovim.io/) for quick edits
 - **AI Agents**: [OpenCode](https://opencode.ai/) + [OpenRouter](https://openrouter.ai/)
-- **Terminal**: [Alacritty](https://alacritty.org/) with [Zellij](https://zellij.dev/) as multiplexer
-- **Shell**: [NuShell](https://www.nushell.sh/) as primary, with Bash as fallback
+- **Terminal**: [Ghostty](https://ghostty.org/) with [Zellij](https://zellij.dev/) as multiplexer
+- **Shell**: [Fish](https://fishshell.com/) as my main shell, with Bash as secondary
+- **Shell Enhancers**: [Starship](https://starship.rs/), [zoxide](https://github.com/ajeetdsouza/zoxide), [Atuin](https://atuin.sh/), [bat](https://github.com/sharkdp/bat)
+- **Dev Tools**: [Mise](https://mise.jdx.dev/), [Just](https://github.com/casey/just), [prek](https://prek.j178.dev/)
+- **Git Workflow**: [gitree](https://github.com/ruancomelli/gitree), [Graphite](https://graphite.dev/), [Lazygit](https://github.com/jesseduffield/lazygit), [Delta](https://github.com/dandavison/delta), [Difftastic](https://github.com/Wilfred/difftastic)
+- **Knowledge**: [Obsidian](https://obsidian.md/)
 - **OS**: Ubuntu 26.04 LTS
 - **Theme**: [Dracula](https://draculatheme.com/) (created by [a fellow Brazilian](https://zenorocha.com/) 🇧🇷)
-
-#### ⚡ Productivity Toolkit
-
-<table>
-<tr>
-<td><b>Shell Enhancers</b></td>
-<td>
-<a href="https://starship.rs/">Starship</a> •
-<a href="https://github.com/ajeetdsouza/zoxide">zoxide</a> •
-<a href="https://atuin.sh/">Atuin</a> •
-<a href="https://github.com/sharkdp/bat">bat</a>
-</td>
-</tr>
-<tr>
-<td><b>Dev Tools</b></td>
-<td>
-<a href="https://mise.jdx.dev/">Mise</a> •
-<a href="https://github.com/casey/just">Just</a> •
-<a href="https://docs.astral.sh/uv/">uv</a> •
-<a href="https://docs.astral.sh/ruff/">Ruff</a>
-</td>
-</tr>
-<tr>
-<td><b>Git Workflow</b></td>
-<td>
-<a href="https://graphite.dev/">Graphite</a> •
-<a href="https://github.com/jesseduffield/lazygit">Lazygit</a> •
-<a href="https://github.com/dandavison/delta">Delta</a> •
-<a href="https://github.com/Wilfred/difftastic">Difftastic</a>
-</td>
-</tr>
-<tr>
-<td><b>Code Quality</b></td>
-<td>
-<a href="https://docs.astral.sh/ruff/">Ruff</a> •
-<a href="https://mypy.readthedocs.io/">Mypy</a> •
-<a href="https://pre-commit.com/">pre-commit</a> •
-<a href="https://sourcery.ai/">Sourcery</a>
-</td>
-</tr>
-<tr>
-<td><b>Python Stack</b></td>
-<td>
-<a href="https://docs.pytest.org/">Pytest</a> •
-<a href="https://docs.pydantic.dev/">Pydantic</a> •
-<a href="https://www.langchain.com/">LangChain</a> •
-<a href="https://typer.tiangolo.com/">Typer</a> •
-<a href="https://rich.readthedocs.io/">Rich</a> •
-<a href="https://www.mkdocs.org/">MkDocs</a>
-</td>
-</tr>
-<tr>
-<td><b>Data & ML</b></td>
-<td>
-<a href="https://numpy.org/">NumPy</a> •
-<a href="https://pandas.pydata.org/">Pandas</a> •
-<a href="https://pandera.readthedocs.io/">Pandera</a> •
-<a href="https://www.tensorflow.org/">TensorFlow</a> •
-<a href="https://keras.io/">Keras</a> •
-<a href="https://autokeras.com/">AutoKeras</a> •
-<a href="https://www.sqlalchemy.org/">SQLAlchemy</a>
-</td>
-</tr>
-<tr>
-<td><b>Code Analysis</b></td>
-<td>
-<a href="https://tree-sitter.github.io/tree-sitter/">Tree-Sitter</a>
-</td>
-</tr>
-<tr>
-<td><b>Knowledge</b></td>
-<td>
-<a href="https://obsidian.md/">Obsidian</a>
-</td>
-</tr>
-</table>
 
 ---
 
 ### 📊 GitHub Stats
+
+Here's some random GitHub stats that say little about me but look cool.
 
 <sup>_Note that this only includes public contributions._</sup>
 
