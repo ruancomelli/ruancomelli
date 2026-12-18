@@ -241,7 +241,7 @@ Here's what my development environment looks like:
 - **Terminal**: [Ghostty](https://ghostty.org/) with [Zellij](https://zellij.dev/) as multiplexer
 - **Shell**: [Fish](https://fishshell.com/) as my main shell, with Bash as secondary
 - **Shell Enhancers**: [Starship](https://starship.rs/), [zoxide](https://github.com/ajeetdsouza/zoxide), [Atuin](https://atuin.sh/), [bat](https://github.com/sharkdp/bat)
-- **Dev Tools**: [Mise](https://mise.jdx.dev/), [Just](https://github.com/casey/just), [prek](https://prek.j178.dev/)
+- **Dev Tools**: [Mise](https://mise.jdx.dev/), [Just](https://github.com/casey/just), [prek](https://prek.j178.dev/), [chezmoi](https://www.chezmoi.io/)
 - **Git Workflow**: [gitree](https://github.com/ruancomelli/gitree), [Graphite](https://graphite.com/), [Lazygit](https://github.com/jesseduffield/lazygit), [Delta](https://github.com/dandavison/delta), [Difftastic](https://github.com/Wilfred/difftastic)
 - **Knowledge**: [Obsidian](https://obsidian.md/)
 - **OS**: Ubuntu 26.04 LTS
