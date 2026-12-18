@@ -121,6 +121,13 @@ At Sourcery, I contributed to building intelligent tools for developers:
 - **Data & ML**: [NumPy](https://numpy.org/), [Pandas](https://pandas.pydata.org/), [Pandera](https://pandera.readthedocs.io/), [TensorFlow](https://www.tensorflow.org/), [Keras](https://keras.io/), [AutoKeras](https://autokeras.com/)
 - **Tooling & Quality**: [uv](https://docs.astral.sh/uv/), [Pytest](https://docs.pytest.org/), [Ruff](https://docs.astral.sh/ruff/), [Mypy](https://mypy.readthedocs.io/)
 
+#### 🦀 Rust Stack
+
+- **CLI & TUI**: [clap](https://docs.rs/clap), [Ratatui](https://ratatui.rs/), [Crossterm](https://docs.rs/crossterm), [dialoguer](https://docs.rs/dialoguer)
+- **Async, Serialization & Errors**: [Tokio](https://tokio.rs/), [Reqwest](https://docs.rs/reqwest), [Serde](https://serde.rs/), [thiserror](https://docs.rs/thiserror), [anyhow](https://docs.rs/anyhow), [tracing](https://docs.rs/tracing)
+- **Python Interop**: [PyO3](https://pyo3.rs/), [Maturin](https://www.maturin.rs/)
+- **Tooling & Quality**: [Clippy](https://doc.rust-lang.org/clippy/), [rustfmt](https://rust-lang.github.io/rustfmt/), [cargo-audit](https://rustsec.org/), [cargo-deny](https://embarkstudios.github.io/cargo-deny/), [assert_cmd](https://docs.rs/assert_cmd)
+
 #### 🌱 Current Focus
 
 - 🦀 Maintaining the Rust toolchain and Chisel slices across Ubuntu releases
