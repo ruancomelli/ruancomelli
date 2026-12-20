@@ -152,8 +152,6 @@ For the full résumé, talks, and detailed skills breakdown, see [ruancomelli.co
 
 #### 🦀 Rust Stack
 
-As used in [`thermite`](https://github.com/canonical/thermite) and [`gitree`](https://github.com/ruancomelli/gitree):
-
 - **CLI & TUI**: [clap](https://docs.rs/clap), [Ratatui](https://ratatui.rs/), [Crossterm](https://docs.rs/crossterm), [dialoguer](https://docs.rs/dialoguer)
 - **Async, Serialization & Errors**: [Tokio](https://tokio.rs/), [Serde](https://serde.rs/), [thiserror](https://docs.rs/thiserror), [anyhow](https://docs.rs/anyhow), [tracing](https://docs.rs/tracing)
 - **Tooling & Quality**: [Clippy](https://doc.rust-lang.org/clippy/), [rustfmt](https://rust-lang.github.io/rustfmt/), [cargo-audit](https://rustsec.org/), [assert_cmd](https://docs.rs/assert_cmd)
@@ -164,7 +162,7 @@ As used in [`thermite`](https://github.com/canonical/thermite) and [`gitree`](ht
 - **Data & ML**: [NumPy](https://numpy.org/), [Pandas](https://pandas.pydata.org/), [Pandera](https://pandera.readthedocs.io/), [TensorFlow](https://www.tensorflow.org/), [Keras](https://keras.io/), [AutoKeras](https://autokeras.com/)
 - **Tooling & Quality**: [uv](https://docs.astral.sh/uv/), [Pytest](https://docs.pytest.org/), [Ruff](https://docs.astral.sh/ruff/), [Mypy](https://mypy.readthedocs.io/)
 
-See [ruancomelli.com/about/resume/#skills](https://www.ruancomelli.com/about/resume/#skills) for the complete skills list and project evidence.
+See [ruancomelli.com/about/resume/#skills](https://www.ruancomelli.com/about/resume/#skills) for the complete list of skills and tools.
 
 ---
 
