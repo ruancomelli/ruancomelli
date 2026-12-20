@@ -19,14 +19,14 @@ Focused on systems packaging, developer tools, and AI-assisted workflows
 
 Outside of ~~crafting bugs~~ writing code:
 
-- Brazilian based in [Florianópolis](https://en.wikipedia.org/wiki/Florian%C3%B3polis)
-- Mechanical engineer by training - Bachelor's and Master's from the [Federal University of Santa Catarina (UFSC)](https://en.ufsc.br/)
-- Software developer by passion (mostly self-taught)
-- Dinosaur enthusiast (what's your favorite one?)
-- Proud father to two adorable chihuahuas who think they're much bigger than they actually are
-- Beach volleyball player with more enthusiasm than skill
-- Still in love with [Hollow Knight](https://www.hollowknight.com/) and [Silksong](https://hollowknightsilksong.com/)
-- Addicted to [Pneuma, by TOOL](https://open.spotify.com/track/03sEzk1VyrUZSgyhoQR0LZ)
+- 📍 Brazilian based in [Florianópolis](https://en.wikipedia.org/wiki/Florian%C3%B3polis)
+- 🎓 Mechanical engineer by training - Bachelor's and Master's from the [Federal University of Santa Catarina (UFSC)](https://en.ufsc.br/)
+- 💻 Software developer by passion (mostly self-taught)
+- 🦖 Dinosaur enthusiast (what's your favorite one?)
+- 🐕 Proud father to two adorable chihuahuas who think they're much bigger than they actually are
+- 🏐 Beach volleyball player with more enthusiasm than skill
+- 🎮 Still in love with [Hollow Knight](https://www.hollowknight.com/) and [Silksong](https://hollowknightsilksong.com/)
+- 🎧 Addicted to [Pneuma, by TOOL](https://open.spotify.com/track/03sEzk1VyrUZSgyhoQR0LZ)
 
 ---
 
@@ -142,7 +142,7 @@ For the full résumé, talks, and detailed skills breakdown, see [ruancomelli.co
 
 ---
 
-### 🛠️ Skills & Setup
+### 🛠️ Skills
 
 - **Rust toolchain & Ubuntu/Debian packaging**: `dpkg`, `debuild`, `dh-cargo`, `lintian`, `autopkgtest`, Launchpad, PPAs, multi-arch builds
 - **Developer CLI & static analysis tooling**: Rust & Python CLIs (`clap`, `Typer`), Ruff, Mypy, Tree-sitter, packaging automation
@@ -150,25 +150,25 @@ For the full résumé, talks, and detailed skills breakdown, see [ruancomelli.co
 - **Minimal containers**: [Chisel](https://github.com/canonical/chisel-releases) slice engineering for Ubuntu container images
 - **Scientific computing & reproducible ML**: Computer vision, TensorFlow/Keras, AutoML, data validation
 
-<details>
-<summary><b>Python &amp; Rust Stacks</b></summary>
+#### 🦀 Rust Stack
 
-**Rust** (as used in [`thermite`](https://github.com/canonical/thermite) and [`gitree`](https://github.com/ruancomelli/gitree)):
+As used in [`thermite`](https://github.com/canonical/thermite) and [`gitree`](https://github.com/ruancomelli/gitree):
+
 - **CLI & TUI**: [clap](https://docs.rs/clap), [Ratatui](https://ratatui.rs/), [Crossterm](https://docs.rs/crossterm), [dialoguer](https://docs.rs/dialoguer)
 - **Async, Serialization & Errors**: [Tokio](https://tokio.rs/), [Serde](https://serde.rs/), [thiserror](https://docs.rs/thiserror), [anyhow](https://docs.rs/anyhow), [tracing](https://docs.rs/tracing)
 - **Tooling & Quality**: [Clippy](https://doc.rust-lang.org/clippy/), [rustfmt](https://rust-lang.github.io/rustfmt/), [cargo-audit](https://rustsec.org/), [assert_cmd](https://docs.rs/assert_cmd)
 
-**Python**:
+#### 🐍 Python Stack
+
 - **Libraries & Frameworks**: [Pydantic](https://docs.pydantic.dev/), [Pydantic AI](https://ai.pydantic.dev/), [LangChain](https://www.langchain.com/), [LangGraph](https://www.langchain.com/langgraph), [LangSmith](https://www.langchain.com/langsmith), [Typer](https://typer.tiangolo.com/), [Rich](https://rich.readthedocs.io/), [SQLAlchemy](https://www.sqlalchemy.org/), [MkDocs](https://www.mkdocs.org/)
 - **Data & ML**: [NumPy](https://numpy.org/), [Pandas](https://pandas.pydata.org/), [Pandera](https://pandera.readthedocs.io/), [TensorFlow](https://www.tensorflow.org/), [Keras](https://keras.io/), [AutoKeras](https://autokeras.com/)
 - **Tooling & Quality**: [uv](https://docs.astral.sh/uv/), [Pytest](https://docs.pytest.org/), [Ruff](https://docs.astral.sh/ruff/), [Mypy](https://mypy.readthedocs.io/)
 
 See [ruancomelli.com/about/resume/#skills](https://www.ruancomelli.com/about/resume/#skills) for the complete skills list and project evidence.
 
-</details>
+---
 
-<details>
-<summary><b>My Dev Setup</b></summary>
+### 💻 My Dev Setup
 
 - **Editor/IDE**: [Zed](https://zed.dev/) as my main editor, with [Neovim](https://neovim.io/) for quick edits
 - **AI Agents**: [OpenCode](https://opencode.ai/) + [OpenRouter](https://openrouter.ai/)
@@ -181,8 +181,6 @@ See [ruancomelli.com/about/resume/#skills](https://www.ruancomelli.com/about/res
 - **OS**: Ubuntu 26.04 LTS
 - **Theme**: [Dracula](https://draculatheme.com/) (created by [a fellow Brazilian](https://zenorocha.com/) 🇧🇷)
 
-</details>
-
 ---
 
 ### 👋 Elsewhere
@@ -190,6 +188,8 @@ See [ruancomelli.com/about/resume/#skills](https://www.ruancomelli.com/about/res
 I'm always open to interesting conversations and open-source collaborations - especially around Rust, Python, Ubuntu/Debian, developer tools, and AI-assisted workflows. Feel free to reach out or just say hi!
 
 Also on [Telegram](https://t.me/ruancomelli) · [Steam](https://steamcommunity.com/id/rugortal) · [Strava](https://www.strava.com/athletes/ruancomelli) · [Lattes](https://lattes.cnpq.br/7487311361488692)
+
+#### 🎵 Let's listen to some music together!
 
 <p align="center">
 <a href="https://spotify-now-playing-theta-seven.vercel.app/api/now-playing?redirect=true">
