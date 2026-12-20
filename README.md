@@ -49,7 +49,7 @@ Outside of ~~crafting bugs~~ writing code:
 
 More projects and write-ups on [ruancomelli.com/projects](https://www.ruancomelli.com/projects/).
 
-<sub>Most of my Ubuntu and Debian packaging happens on <a href="https://launchpad.net/~ruancomelli">Launchpad</a> and the Ubuntu archive rather than public GitHub commits, so the cards below only reflect public GitHub activity:</sub>
+<sub>Most of my Ubuntu and Debian packaging happens on <a href="https://launchpad.net/~ruancomelli">Launchpad</a> and the Ubuntu archive, and much of my earlier work lives in private GitHub and Azure DevOps repositories, so the cards below only reflect public GitHub activity:</sub>
 
 <p align="center">
 <a href="https://github.com/stats-organization/github-stats-extended">
